@@ -8,7 +8,7 @@ tags:
 
 Tenk deg at du gir denne oppgaven til elevene dine. De må finne ut hvor mye tapet de trenger, undersøke priser, gjøre beregninger og vurdere om svaret gir mening.
 
-Høres det ut som noe som passer til [[../undervisningsressurser/Læreplanen i matematikk/om-faget/kjerneelementer|kjerneelementene]] `modellering og anvendelser` eller `utforskende matematikk`? Kanskje en oppgave som passer godt inn i dagens læreplan?
+Høres det ut som noe som passer til [[03-Kjerneelementene|kjerneelementene]] `modellering og anvendelser` eller `utforskende matematikk`? Kanskje en oppgave som passer godt inn i dagens læreplan?
 
 Oppgaven er faktisk fra [normalplanen i 1939](https://www.nb.no/items/URN:NBN:no-nb_digibok_2008041400045?page=143).
 
@@ -52,4 +52,4 @@ Vil du undersøke denne sammenhengen videre? Les [[../tenkende-klasserom/00-intr
 
 Vil du heller se nærmere på hva læreplanen legger i det å _kunne_ matematikk? Fortsett til //kompetanse-kunnskap-og-dybdelaering|Kompetanse, kunnskap og dybdelæring]].
 
-**[[../undervisningsressurser/Læreplanen i matematikk/index|Tilbake til oversikten over læreplanen i matematikk]]**
+**FIXME//noegaltmedlenke!index.md|Tilbake til oversikten over læreplanen i matematikk]]**
