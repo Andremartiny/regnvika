@@ -1,5 +1,5 @@
 ---
-title: Kompetanse, kunnskap og dybdelæring
+title: Kompetanse, kunnskap og dybdelæring i matematikk
 order: 100/130
 tags:
 ---
