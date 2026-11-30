@@ -42,4 +42,4 @@ Deretter kommer kompetansemålene. De gjør læreplanens retning mer konkret for
 
 Men et kompetansemål skal ikke leses løsrevet fra det som står under «Om faget». **Kjerneelementene hjelper oss blant annet å forstå hva målene betyr, og hvilket innhold og hvilke arbeidsmåter som kan være relevante.**
 
-Se for eksempel et mål om å bruke ulike representasjoner av prosent. Målet handler ikke bare om å gjennomføre en omregning. Det kan også handle om å se sammenhenger mellom representasjoner, forklare valg og forstå *hvorfor* de beskriver det samme.
+Se for eksempel et mål om å bruke ulike representasjoner av prosent. Målet handler ikke bare om å gjennomføre en omregning. Det kan også handle om å se sammenhenger mellom representasjoner, forklare valg og forstå *hvorfor* de beskriver det samme. Les om [[03-Kunnskap og kompetanse|kunnskap, kompetanse og dybdelæring]] for å --- FIXME

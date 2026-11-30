@@ -4,8 +4,6 @@ order: 100/110
 tags:
 ---
 
-# Tverrfaglige temaer
-
 Hva har matlaging, bygging, idrett og værmeldinger til felles?
 
 ![[../../vedlegg/tverrfaglig.svg|300]]

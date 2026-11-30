@@ -42,7 +42,7 @@ Siden vi ønsker å fostre tenking bør vi kun svare på fortsett-å-tenk-spørs
 > [!success]- Mikrotiltak
 > - [ ] Når elevene stiller deg et **tett-på-spørsmål** eller **slutt-å-tenk-spørsmål** som du ikke vil svare på, kan du heller svare dem med et av disse spørsmålene
 >     - [ ] Er ikke det interessant?
->     - [ ]  Spør du, eller forteller du meg det?
+>     - [ ] Spør du, eller forteller du meg det?
 >     - [ ] Kan du vise meg hvordan du gjorde det?
 >     - [ ] Gir det mening?
 >     - [ ] Er du sikker?

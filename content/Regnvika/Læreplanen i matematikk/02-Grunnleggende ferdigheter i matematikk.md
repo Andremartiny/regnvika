@@ -4,8 +4,6 @@ order: 100/120
 tags:
 ---
 
-# Grunnleggende ferdigheter
-
 En klasse skal sammenligne to mobilabonnementer. Det ene har en lav månedspris, men høy pris per gigabyte. Det andre koster mer i måneden, men mindre per gigabyte.
 
 Hva lønner seg? Elevene må lese prisene, finne ut hvilke opplysninger som betyr noe, regne på ulike forbruk og forklare hvorfor de anbefaler det ene eller det andre. Kanskje lager de en tabell eller tegner grafer for å undersøke når abonnementene blir like dyre.
@@ -64,4 +62,4 @@ Det gir oss et nyttig spørsmål når vi planlegger: **Får elevene bare utføre
 
 Og når vi først bruker matematikk til å velge et mobilabonnement, er vi allerede på vei ut av selve matematikkfaget. **Hva skal elevene kunne bruke matematikken til i livet og samfunnet?**
 
-**Les videre:** //tverrfaglige-temaer|Tverrfaglige temaer]]
+**Les videre:** [[Regnvika/Læreplanen i matematikk/01-Tverrfaglige tema|Tverrfaglige temaer]]

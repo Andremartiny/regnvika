@@ -4,8 +4,6 @@ order: 100/130
 tags:
 ---
 
-# Kompetanse, kunnskap og dybdelæring
-
 Tenk deg at du har arbeidet med areal i matematikktimene. Elevene har lært at arealet av et rektangel kan finnes ved å multiplisere lengden med bredden. De har øvd på flere oppgaver, og de fleste får riktige svar.
 
 Men så gir du dem en litt annen oppgave:

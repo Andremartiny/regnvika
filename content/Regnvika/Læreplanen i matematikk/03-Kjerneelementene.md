@@ -4,12 +4,10 @@ order: 100/101
 tags:
 ---
 
-# Kjerneelementene
-
 Du setter sammen to firkantede bord og spør elevene hvor mange som får plass rundt dem. Rundt ett bord er det plass til fire. Når to bord settes inntil hverandre, blir det plass til seks.
 
 Hva skjer når vi setter sammen tre bord? Eller ti? **Kan elevene finne ut hvor mange plasser vi får rundt** _**hvilket som helst**_ **antall bord?**
-
+FIXME BILDE
 Noen begynner kanskje å tegne. Andre setter opp en tabell. En elev legger merke til at hvert nytt bord gir to ekstra plasser. En annen prøver å forklare hvorfor det alltid blir slik.
 
 Dette er en liten matematikkoppgave. Men legg merke til hvor mye matematikk som kan foregå før elevene har skrevet en eneste formel.
@@ -88,4 +86,4 @@ Det får også betydning for hva vi legger i //kompetanse-kunnskap-og-dybdelaeri
 
 Hvis eleven bare svarer «52 plasser», vet vi noe om resultatet. Hvis eleven også kan vise, forklare og vurdere regelen, får vi vite mer om hva eleven kan bruke matematikken til.
 
-**Tilbake til** FIXMELENKE
+**Tilbake til** [[Regnvika/Læreplanen i matematikk/index|oversikten over læreplanen]]
