@@ -6,7 +6,7 @@ tags:
 
 Hva har matlaging, bygging, idrett og værmeldinger til felles?
 
-![[../../vedlegg/tverrfaglig.svg|300]]
+![[../../../vedlegg/tverrfaglig.svg|300]]
 
 Matematikk, selvfølgelig. Vi møter tall, målinger, beregninger og statistikk nesten overalt, ofte uten å tenke over det.
 
@@ -15,9 +15,9 @@ Men hvorfor er dette viktig i matematikkundervisningen?
 Tenk deg at du skal ut på tur. Kommer det til å regne? Trenger du regnjakke?
 
 [Wiik](https://www.researchgate.net/publication/366696690_Trends_in_everyday_mathematics_the_case_of_newspaper_weather_forecasts#fullTextFileContent) undersøkte hvordan værmeldingene i _VG_ og _Aftenposten_ endret seg fra 1945 til 2015. Tidligere besto de i stor grad av tekst som beskrev hvordan været ville bli.
-![[../../vedlegg/gammelvær.svg|200]]
+![[../../../vedlegg/gammelvær.svg|200]]
 I dag møter vi langt flere tall, grafer, kart og sannsynligheter.
-![[../../vedlegg/modernevær.svg|200]]
+![[../../../vedlegg/modernevær.svg|200]]
 Vi får mer informasjon, men må også tolke mer av den selv. Hva betyr egentlig 60 % sannsynlighet for regn? Og hva forteller grafene oss?
 
 **Det er her matematikken blir viktig.** Vi trenger den ikke bare for å regne, men også for å forstå informasjonen vi møter og ta informerte valg.

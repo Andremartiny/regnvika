@@ -1,23 +1,9 @@
 ---
-title: Kompetanse, kunnskap og dybdelæring
+title: Kompetanse, kunnskap og dybdelæring i matematikk
 order: 100/130
 tags:
 ---
-
-Tenk deg at du har arbeidet med areal i matematikktimene. Elevene har lært at arealet av et rektangel kan finnes ved å multiplisere lengden med bredden. De har øvd på flere oppgaver, og de fleste får riktige svar.
-
-Men så gir du dem en litt annen oppgave:
-
-> [!question] Spørsmål 
-> **Hvor mye gulvbelegg trenger vi til et L-formet rom?**
-
-Plutselig er det ikke like opplagt hva de skal gjøre. Noen leter etter en formel som passer, mens andre begynner å tegne. Kanskje oppdager noen at de kan dele rommet i to rektangler og legge sammen arealene. Andre finner arealet av et større rektangel og trekker fra delen som mangler.
-
-Elevene har lært den samme formelen, men det er ikke sikkert alle klarer å bruke den i denne situasjonen.
-
-Det får oss til å lure:
-
-> **Hva betyr det egentlig at en elev har lært noe?**
+FIXME INTRO HER?!?!
 
 ## Å vite noe og å kunne bruke det
 
@@ -77,9 +63,9 @@ Men kanskje kan vi oftere spørre oss:
 
 **Hva får elevene anledning til å forstå gjennom denne oppgaven? Og hva får de brukt kunnskapen sin til?**
 
-Dette er spørsmål som også er interessante når vi skal tolke [[03-Kjerneelementene|kjerneelementene i matematikk]] og planlegge undervisningen.
+Dette er spørsmål som også er interessante når vi skal tolke [[../01 - Om faget/03-Kjerneelementene|kjerneelementene i matematikk]] og planlegge undervisningen.
 
 FIXME - Hvis vi skal ha teori kan vi jo det i bunnen her og heller lenke til det?'
 
 > [!success]- **Vil du lese mer om teorien?**
-> Niss og Jensen beskriver åtte sider ved matematisk [[../undervisningsressurser/begreper/Kompetanse|Kompetanse]]. Hiebert og Lefevre beskriver [[../undervisningsressurser/begreper/Kunnskap - Hiebert og Lefevre|Kunnskap]] og skiller mellom prosedyrekunnskap og begrepsmessig kunnskap. Disse perspektivene kan hjelpe oss å undersøke forskjellige sider ved elevenes matematiske forståelse.
+> Niss og Jensen beskriver åtte sider ved matematisk [[../../undervisningsressurser/begreper/Kompetanse|Kompetanse]]. Hiebert og Lefevre beskriver [[../../undervisningsressurser/begreper/Kunnskap - Hiebert og Lefevre|Kunnskap]] og skiller mellom prosedyrekunnskap og begrepsmessig kunnskap. Disse perspektivene kan hjelpe oss å undersøke forskjellige sider ved elevenes matematiske forståelse.

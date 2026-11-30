@@ -4,8 +4,8 @@ order: 100
 draft: true
 ---
 - [ ] [[Regnvika/Læreplanen i matematikk/index|index]] FIXME'en
-    - [ ] [[Regnvika/Læreplanen i matematikk/00-Skolefaget Matematikk|00-Skolefaget Matematikk]] FIXME'en + skrive om mhp index fila til læreplanen?
-- [ ] [[Regnvika/Læreplanen i matematikk/03-Kjerneelementene|03-Kjerneelementene]] FIXME'en
+    - [ ] [[Regnvika/Læreplanen i matematikk/01 - Om faget/00-Skolefaget Matematikk|00-Skolefaget Matematikk]] FIXME'en + skrive om mhp index fila til læreplanen?
+- [ ] [[Regnvika/Læreplanen i matematikk/01 - Om faget/03-Kjerneelementene|03-Kjerneelementene]] FIXME'en
 - [ ] [[Regnvika/tenkende-klasserom/01-oppgaver|01-oppgaver]] FIXME'en
 - [ ] [[Regnvika/tenkende-klasserom/02-gruppesammensetning|02-gruppesammensetning]] FIXME'en
 - [ ] [[Regnvika/tenkende-klasserom/04-klasserommet|04-klasserommet]] FIXME'en. Gi en praktisk løsning som ikke forutsetter at læreren kan møblere om permanent.

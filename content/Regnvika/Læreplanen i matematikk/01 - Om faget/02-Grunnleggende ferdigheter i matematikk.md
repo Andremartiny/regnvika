@@ -17,27 +17,27 @@ De fem grunnleggende ferdighetene – *muntlige ferdigheter, å kunne skrive, å
 Ordet *grunnleggende* kan få det til å høres ut som noe elevene skal bli ferdige med de første skoleårene. Men ferdighetene utvikles gjennom hele opplæringen, **i fagene**. I matematikk er de måter å utforske, forstå, uttrykke og bruke matematikk på.
 
 > [!tip] Å snakke matematikk
-> ![[../../vedlegg/snakk.svg|200]]
+> ![[../../../vedlegg/snakk.svg|200]]
 > Se for deg at to elever har fått forskjellige svar på abonnementsoppgaven. Den ene sier: «Mitt er billigst.» Den andre spør: «Ja, men ved hvor stort forbruk?»
 > 
 > Nå handler samtalen ikke bare om å presentere et svar. Elevene må forklare, lytte og kanskje endre oppfatning. Muntlige ferdigheter utvikles når elevene får bruke hverdagsspråk og gradvis mer presise matematiske begreper til å undersøke ideer sammen.
 
 > [!tip] Å skrive matematikk
 > 
-> ![[../../vedlegg/sjekkselv.svg|200]]
+> ![[../../../vedlegg/sjekkselv.svg|200]]
 > En elev kan ha forstått en løsning uten at det kommer tydelig fram på arket. Når eleven skriver en forklaring, lager en tabell eller setter opp en formel, blir tankegangen mulig å undersøke – både for eleven selv og for andre.
 > 
 > Å skrive matematikk handler derfor ikke bare om å føre regnestykker pent. Det handler også om å beskrive sammenhenger, begrunne valg og gjøre løsninger forståelige.
 
 > [!tip] Å lese matematikk
-> ![[../../vedlegg/lesematematikk.svg|200]]
+> ![[../../../vedlegg/lesematematikk.svg|200]]
 > I abonnementsoppgaven ligger matematikken kanskje i en prisliste, en fotnote eller en graf. Elevene må finne informasjon, tolke hva den betyr og vurdere hva som er relevant.
 > 
 > Å lese i matematikk er mer enn å forstå ordene i læreboken. Det handler om å skape mening i tekst, symboler, tabeller, diagrammer og andre framstillinger som ofte må leses sammen.
 
 > [!tip] Å kunne regne
 > 
-> ![[../../vedlegg/svareneer.svg|200]]
+> ![[../../../vedlegg/svareneer.svg|200]]
 > 
 > Når elevene sammenligner prisene, trenger de strategier og sikre regneferdigheter. De må kunne gjennomføre utregninger, men også avgjøre **hva** de skal regne ut, **hvordan** de vil gjøre det, og **om** svaret virker rimelig.
 > 
@@ -46,7 +46,7 @@ Ordet *grunnleggende* kan få det til å høres ut som noe elevene skal bli ferd
 
 > [!tip] Digitale ferdigheter
 > 
-> ![[../../vedlegg/modernevær.svg|200]]
+> ![[../../../vedlegg/modernevær.svg|200]]
 > 
 > Et regneark kan gjøre det enkelt å prøve mange ulike verdier for dataforbruk. En graftegner kan vise hvor prisene krysser hverandre. Men det er fortsatt eleven som må forstå hva modellen viser, og om den svarer på spørsmålet.
 > 
@@ -62,4 +62,4 @@ Det gir oss et nyttig spørsmål når vi planlegger: **Får elevene bare utføre
 
 Og når vi først bruker matematikk til å velge et mobilabonnement, er vi allerede på vei ut av selve matematikkfaget. **Hva skal elevene kunne bruke matematikken til i livet og samfunnet?**
 
-**Les videre:** [[Regnvika/Læreplanen i matematikk/01-Tverrfaglige tema|Tverrfaglige temaer]]
+**Les videre:** [[01-Tverrfaglige tema|Tverrfaglige temaer]]

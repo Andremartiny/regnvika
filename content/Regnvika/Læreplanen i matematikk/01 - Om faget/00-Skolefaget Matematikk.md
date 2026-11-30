@@ -18,7 +18,7 @@ Det kan få oss til å lure:
 
 ## Hva sier læreplanene?
 
-![[../../vedlegg/læreplanene.svg|800]] FIXMEjegharglemt å skrive tekst i boksene...
+![[../../../vedlegg/læreplanene.svg|800]] FIXMEjegharglemt å skrive tekst i boksene...
 
 Går vi tilbake til 1939 da [normalplanen ](https://www.nb.no/items/URN:NBN:no-nb_digibok_2008041400045) kom, skulle elevene ikke bare sitte og ta imot kunnskap. Gjennom _arbeidsskoleprinsippet_ skulle de lære ved å være aktive, arbeide selvstendig og møte problemer knyttet til egne erfaringer og hverdagslivet.
 
@@ -44,11 +44,11 @@ Og her oppstår et interessant spørsmål: **Hvis vi har ønsket dette så lenge
 
 En del av svaret er at det er forskjell på det en læreplan ønsker, og det som faktisk skjer i et klasserom. En læreplan kan framheve utforsking og selvstendighet, men den bestemmer ikke hvordan elevene grupperes, hvilke oppgaver de møter, eller hva som skjer når de står fast.
 
-Det er nettopp dette skillet mellom _intensjon_ og _praksis_ som gjør rammeverket _[[../tenkende-klasserom/00-introduksjon|et tenkende klasserom]]_ interessant for oss. Liljedahl undersøker hvordan etablerte klasseromspraksiser kan påvirke elevenes muligheter til å tenke. Det betyr ikke at læreplanen foreskriver de 14 praksisene, men at de kan være én måte å arbeide med flere av ambisjonene på. 
+Det er nettopp dette skillet mellom _intensjon_ og _praksis_ som gjør rammeverket _[[../../tenkende-klasserom/00-introduksjon|et tenkende klasserom]]_ interessant for oss. Liljedahl undersøker hvordan etablerte klasseromspraksiser kan påvirke elevenes muligheter til å tenke. Det betyr ikke at læreplanen foreskriver de 14 praksisene, men at de kan være én måte å arbeide med flere av ambisjonene på. 
 
-![[../../vedlegg/tenkende klasserom.svg]]
+![[../../../vedlegg/tenkende klasserom.svg]]
 
-Vil du undersøke denne sammenhengen videre? Les [[../tenkende-klasserom/00-introduksjon|For å lære må man tenke]] om Liljedahls forskning.
+Vil du undersøke denne sammenhengen videre? Les [[../../tenkende-klasserom/00-introduksjon|For å lære må man tenke]] om Liljedahls forskning.
 
 Vil du heller se nærmere på hva læreplanen legger i det å _kunne_ matematikk? Fortsett til [[Regnvika/Læreplanen i matematikk/03-Kunnskap og kompetanse|Kompetanse, kunnskap og dybdelæring]].
 
