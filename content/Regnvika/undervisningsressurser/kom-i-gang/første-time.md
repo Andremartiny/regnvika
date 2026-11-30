@@ -15,7 +15,8 @@ Opplegget passer for elever som kan addere og subtrahere med tall innenfor 20 ut
 
 - Velg en måte å [[../../tenkende-klasserom/02-gruppesammensetning|lage synlig tilfeldige grupper]]. 
 - Gjør klar [[../../tenkende-klasserom/03-vertikale-tavler|vertikale tavler]], én tusj per gruppe og noe å viske med. Tilpass arbeidssted og uttrykksmåte slik at alle kan delta.
-- Ha tallene 1–10 og reglene klare til å vises. Tallkort kan hjelpe med å holde oversikt. Vurder om alle gruppene skal ha tallene og operasjonene som faktiske konkreter de kan bruke! FIXME LAG ET BILDE HER!?
+- Ha tallene 1–10 og reglene klare til å vises. Tallkort kan hjelpe med å holde oversikt. Vurder om alle gruppene skal ha tallene og operasjonene som faktiske konkreter de kan bruke! 
+  ![[../../../vedlegg/svareneer.svg]]
 - Gjør oppgaven selv, forbered noen hint mulige løsninger. 
 - Bestem hva du vil lytte etter: oversikt over brukte tall og begrunnelser som avgrenser mulighetene.
 
