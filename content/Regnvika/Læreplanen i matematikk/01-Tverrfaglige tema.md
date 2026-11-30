@@ -3,15 +3,36 @@ title: Tverrfaglige tema
 order: 100/110
 tags:
 ---
-Når vi snakker om tverrfaglighet i matematikk, er det lett å tenke på samarbeid med naturfag, fysikk, kjemi eller biologi. Det er naturlige koblinger. Samtidig er matematikk relevant langt utover de naturvitenskapelige fagene. Vi møter matematikk hver dag, ofte uten å tenke over det. Tall, tabeller, grafer og statistikk brukes til å beskrive forhold i arbeidslivet, samfunnet og hverdagen vår. Skal vi kunne forstå informasjonen vi møter, og ta informerte valg, trenger vi matematisk kompetanse.
 
-> [!tip]- Eksempel - værmeldinger 
->[Wiik](https://www.researchgate.net/publication/366696690_Trends_in_everyday_mathematics_the_case_of_newspaper_weather_forecasts#fullTextFileContent) viser blant annet hvordan værmeldingene i _VG_ og _Aftenposten_ har endret seg fra 1945 til 2015. Fram til 1980-tallet besto værmeldingene hovedsakelig av tekst som forklarte hvordan været ville bli. I dag dominerer tabeller, kart og grafer, mens mengden forklarende tekst er langt mindre.
+Hva har matlaging, bygging, idrett og værmeldinger til felles?
 
-![[../../Files/Designer (3).png|688]]
+![[../../vedlegg/tverrfaglig.svg|300]]
 
-Eksempelet illustrerer ikke bare at værmeldingene ser annerledes ut, men at leseren også har fått en litt annen rolle. Der man tidligere fikk ferdig tolket informasjon, må man i dag selv lese, organisere og tolke dataene for å forstå hva de betyr i praksis. På mange måter har værmeldingene blitt langt mer matematiske. Denne utviklingen gjenspeiles også i læreplanen, hvor matematikk knyttes spesielt til de [[../undervisningsressurser/Læreplanen i matematikk/om-faget/tverrfaglige-temaer|tverrfaglige temaene]] _folkehelse og livsmestring_ og _demokrati og medborgerskap_.
+Matematikk, selvfølgelig. Vi møter tall, målinger, beregninger og statistikk nesten overalt, ofte uten å tenke over det.
 
-De tverrfaglige temaene relateres til matematikk i den forstand at elevene skal kunne utforske, analysere og vurdere informasjon fra datasett og ulike typer tallmaterial. Målet er ikke bare at elevene skal lære matematikk, men de skal gjøres i stand til å forstå verden rundt seg, kunne vurdere påstander, delta i samfunnsdebatter, og ta informerte valg i eget liv.
+Men hvorfor er dette viktig i matematikkundervisningen?
 
-De tverrfaglige temaene handler derfor ikke bare om samarbeidet mellom fag. Overordnet handler de også om hvordan hvert enkelt fag kan bidra til å utvikle kunnskap og kompetanse som elevene trenger for å møte utfordringene i samfunnet.
+Tenk deg at du skal ut på tur. Kommer det til å regne? Trenger du regnjakke?
+
+[Wiik](https://www.researchgate.net/publication/366696690_Trends_in_everyday_mathematics_the_case_of_newspaper_weather_forecasts#fullTextFileContent) undersøkte hvordan værmeldingene i _VG_ og _Aftenposten_ endret seg fra 1945 til 2015. Tidligere besto de i stor grad av tekst som beskrev hvordan været ville bli.
+![[../../vedlegg/gammelvær.svg|200]]
+I dag møter vi langt flere tall, grafer, kart og sannsynligheter.
+![[../../vedlegg/modernevær.svg|200]]
+Vi får mer informasjon, men må også tolke mer av den selv. Hva betyr egentlig 60 % sannsynlighet for regn? Og hva forteller grafene oss?
+
+**Det er her matematikken blir viktig.** Vi trenger den ikke bare for å regne, men også for å forstå informasjonen vi møter og ta informerte valg.
+
+## Hva har dette med tverrfaglige temaer å gjøre?
+
+Når vi hører _tverrfaglighet_, tenker vi gjerne på samarbeid mellom matematikk, naturfag og samfunnsfag. Men læreplanens tverrfaglige temaer handler også om **hvordan hvert enkelt fag kan bidra til at elevene forstår og møter utfordringer i eget liv og samfunnet**.
+
+I [matematikkplanen](https://www.udir.no/lk20/mat01-06/om-faget/tverrfaglige-temaer?lang=nob) er særlig to temaer omtalt:
+
+- **Folkehelse og livsmestring:** Å kunne bruke matematikk til å vurdere alternativer og ta informerte valg, for eksempel innen personlig økonomi.
+- **Demokrati og medborgerskap:** Å kunne forstå statistikk, vurdere påstander og stille kritiske spørsmål til hvordan tall brukes i samfunnsdebatten.
+
+Det tredje overordnede temaet, _bærekraftig utvikling_, er også relevant for matematikk.
+
+De tverrfaglige temaene krever altså ikke nødvendigvis store prosjekter på tvers av fag. Det handler også om å vise elevene **hvorfor matematikken de lærer, betyr noe utenfor klasserommet**.
+
+**Tilbake til oversikten:** [[index|Læreplanen i matematikk]]

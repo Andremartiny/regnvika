@@ -31,8 +31,6 @@ Avhengig av mål med timen kan vi forankre kunnskapen ulikt.
   - Kan fungere i de fleste kontekster. Viktig å ha en plan for å klare å forankre _fra_ bunnen.
 En gallerivandring kan være en god ramme. Arbeid kan også samles på én tavle når det gir bedre oversikt. Planlegg en avslutning som alle kan se, høre og delta i.
 
-### Eksempel: Fire rader med ni prikker
-
 ## Tiltak mot et tenkende klasserom
 
 > [!success]- Makrotiltak

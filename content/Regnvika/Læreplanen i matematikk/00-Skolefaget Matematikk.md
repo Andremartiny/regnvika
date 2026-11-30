@@ -8,7 +8,7 @@ tags:
 
 Tenk deg at du gir denne oppgaven til elevene dine. De må finne ut hvor mye tapet de trenger, undersøke priser, gjøre beregninger og vurdere om svaret gir mening.
 
-Høres det ut som noe som passer til [[../undervisningsressurser/Læreplanen i matematikk/om-faget/kjerneelementer|kjerneelementene]] `modellering og anvendelser` eller `utforskende matematikk`? Kanskje en oppgave som passer godt inn i dagens læreplan?
+Høres det ut som noe som passer til [[03-Kjerneelementene|kjerneelementene]] `modellering og anvendelser` eller `utforskende matematikk`? Kanskje en oppgave som passer godt inn i dagens læreplan?
 
 Oppgaven er faktisk fra [normalplanen i 1939](https://www.nb.no/items/URN:NBN:no-nb_digibok_2008041400045?page=143).
 
@@ -36,13 +36,20 @@ Og da **fagfornyelsen (LK20)** kom i 2020, fikk dybdelæring, utforskning, probl
 
 ## Så hva er egentlig nytt?
 
-Det er slående hvor mye som går igjen. I flere generasjoner har læreplanene, med ulik vektlegging, ønsket at elever skal være aktive, arbeide selvstendig og bruke matematikken til mer enn å gjengi en framgangsmåte.
+Ser vi læreplanene under ett, er det slående hvor mye som går igjen. I flere generasjoner har vi ønsket at elevene skal være aktive, arbeide selvstendig og kunne bruke matematikken til mer enn å gjengi en framgangsmåte.
 
-Læreplanene er ikke like, og undervisningen har ikke stått stille. Både faget, samfunnet og synet på læring har utviklet seg. Men ønsket om elever som er kritiske og selvstendige, som tenker selv, .
+Betyr det at ingenting har endret seg? Selvfølgelig ikke. Samfunnet, matematikkfaget og forståelsen vår av læring har utviklet seg. Læreplanene har også lagt ulik vekt på innhold, arbeidsmåter og kompetanse.
 
-Og her oppstår et interessant spørsmål: **Det er én ting å skrive i en læreplan at elever skal tenke selv, utforske, være kritiske. Hvordan får vi det faktisk til å skje i klasserommet?**
+Og her oppstår et interessant spørsmål: **Hvis vi har ønsket dette så lenge, hvorfor er det fortsatt så viktig å diskutere hvordan elevene skal få tenke selv?**
 
-En læreplan forteller oss noe om intensjonene. Vår tolkning er at læreplanen og [[../tenkende-klasserom/00-introduksjon|tenkende klasserom]] egner seg godt sammen. 
+En del av svaret er at det er forskjell på det en læreplan ønsker, og det som faktisk skjer i et klasserom. En læreplan kan framheve utforsking og selvstendighet, men den bestemmer ikke hvordan elevene grupperes, hvilke oppgaver de møter, eller hva som skjer når de står fast.
+
+Det er nettopp dette skillet mellom _intensjon_ og _praksis_ som gjør rammeverket _[[../tenkende-klasserom/00-introduksjon|et tenkende klasserom]]_ interessant for oss. Liljedahl undersøker hvordan etablerte klasseromspraksiser kan påvirke elevenes muligheter til å tenke. Det betyr ikke at læreplanen foreskriver de 14 praksisene, men at de kan være én måte å arbeide med flere av ambisjonene på. 
 
 ![[../../vedlegg/tenkende klasserom.svg]]
 
+Vil du undersøke denne sammenhengen videre? Les [[../tenkende-klasserom/00-introduksjon|For å lære må man tenke]] om Liljedahls forskning.
+
+Vil du heller se nærmere på hva læreplanen legger i det å _kunne_ matematikk? Fortsett til [[Regnvika/Læreplanen i matematikk/03-Kunnskap og kompetanse|Kompetanse, kunnskap og dybdelæring]].
+
+**Tilbake til** [[Regnvika/Læreplanen i matematikk/index|oversikten over læreplanen]]
