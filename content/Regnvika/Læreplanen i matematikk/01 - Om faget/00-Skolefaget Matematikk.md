@@ -50,6 +50,6 @@ Det er nettopp dette skillet mellom _intensjon_ og _praksis_ som gjør rammeverk
 
 Vil du undersøke denne sammenhengen videre? Les [[../../tenkende-klasserom/00-introduksjon|For å lære må man tenke]] om Liljedahls forskning.
 
-Vil du heller se nærmere på hva læreplanen legger i det å _kunne_ matematikk? Fortsett til [[Regnvika/Læreplanen i matematikk/03-Kunnskap og kompetanse|Kompetanse, kunnskap og dybdelæring]].
+Vil du heller se nærmere på hva læreplanen legger i det å _kunne_ matematikk? Fortsett til [[../02 - Kompetansemål og vurdering/01-Kompetanse, kunnskap og dybdelæring i matematikk|Kompetanse, kunnskap og dybdelæring]].
 
 **Tilbake til** [[Regnvika/Læreplanen i matematikk/index|oversikten over læreplanen]]
