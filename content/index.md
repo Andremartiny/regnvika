@@ -2,12 +2,14 @@
 title: Regnvika
 order: "0"
 ---
-Hvordan kan flere elever komme i gang, prøve egne ideer og forklare hvordan de tenker?
+Hvordan kan flere elever komme i gang, prøve egne ideer og forklare hvordan de tenker i matematikkundervisningen?
 
 ![[vedlegg/tenkende klasserom.svg]]
 
-*Hva legger du merke til? Elevene viser ideer på ulike måter og kan undersøke hverandres arbeid. Læreren har god oversikt til å følge opp tenkingen og ideene til elevene.*
+> [!question]- *Hva legger du merke til?*
+> Elevene uttrykker idéene sine på ulike måter, og kan undersøke hverandres arbeid. Læreren har god oversikt til å følge opp tenkingen til elevene.
 
+Formålet med denne siden er... FIXME
 ## Hvor vil du begynne?
 
 Dette er en ressurs for alle som har lyst til å lære om tenkende klasserom, hvordan det er koblet til læreplanen og hvordan du kan planlegge og undervise med bakgrunn i et tenkende klasserom.  
