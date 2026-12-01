@@ -1,5 +1,5 @@
 ---
-title: Kompetansemål og vurdering – hva skal elevene utvikle over tid?
+title: Kompetanse
 order: "100"
 tags:
 ---

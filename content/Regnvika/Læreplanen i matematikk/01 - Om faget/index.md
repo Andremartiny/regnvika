@@ -1,5 +1,5 @@
 ---
-title: Om faget - Hva skal faget bidra med?
+title: Om faget
 order: "100"
 tags:
 ---
