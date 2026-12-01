@@ -9,7 +9,11 @@ Hvordan kan flere elever komme i gang, prøve egne ideer og forklare hvordan de 
 > [!question]- *Hva legger du merke til?*
 > Elevene uttrykker idéene sine på ulike måter, og kan undersøke hverandres arbeid. Læreren har god oversikt til å følge opp tenkingen til elevene.
 
-Formålet med denne siden er... FIXME
+Formålet med denne siden er at det skal være en ressurs for alle som ønsker å planlegge og undervise i tråd med læreplanen i matematikk.
+
+Ressursen ble første gang opprettet i 2026, i kjølvannet av flere debatter og meningsutvekslinger om hva som kan være den beste fremgangsmåten i undervisningen av matematikk i skolen. På den ene siden har du dem som støtter opp om tankeganger som ligger tett opp mot det vi kan kalle direkte instruksjon. På den andre siden har du dem som støtter opp om en mer utforskende tilnærming til matematikkundervisningen. Intensjonen med denne siden er å presentere det som kan anses som en slags middelvei, hvor den pedagogiske og didaktiske tilnærmingen BTC - Building thinking classrooms (gjerne omtalt som "tenkende klasserom" på norsk) er et bærende element for å tolke og undervise i henhold til læreplanen. Hovedpoengene bak BTC er å legge opp til at elever skal tenke mest mulig i arbeidet med matematikk, og at en skal styre undervisningen inn mot læreplanbaserte oppgaver. 
+
+FIXME, egen kommentar: ikke ferdig!!!!!
 ## Hvor vil du begynne?
 
 Dette er en ressurs for alle som har lyst til å lære om tenkende klasserom, hvordan det er koblet til læreplanen og hvordan du kan planlegge og undervise med bakgrunn i et tenkende klasserom.  
