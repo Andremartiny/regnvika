@@ -41,3 +41,50 @@ draft: true
 - [ ] **Vurder et enkelt system for tagger.** Begynn eventuelt med noen få kategorier som `#btc`, `#læreplan` og `#oppgaver`, og se om de faktisk forbedrer navigasjon og søk før dere merker alt.
 - [ ] **Utvikle oppgavebanken med et felles minimum av informasjon:** aktuell elevgruppe, hva elevene trenger å kunne, oppgavestart, mulige hint/utvidelser og spørsmål til oppsummering. Se om noen oppgaver trenger lærerkommentarer eller løsningsforslag som kan åpnes ved behov.
 - [ ] **La noen utenfor prosjektet lese forsiden og ett notat.** Spør: «Hva er Regnvika?», «Hvem er dette for?», «Hva fikk deg til å tenke?» og «Hva ville du klikket på videre?». Bruk svarene før dere legger til flere sider.
+
+
+
+KILDER TIL DEBATTEN
+
+https://www.aftenbladet.no/meninger/debatt/i/wgmv95/matematikk-har-blitt-et-snakkefag-prisen-vi-alle-betaler-for-det-er-hoey
+
+https://www.aftenposten.no/meninger/kronikk/i/o3kV1m/matematikk-elever-laerer-ikke-lenger-aa-regne-skikkelig
+
+https://www.aftenposten.no/meninger/debatt/i/wgz7EG/tina-bru-matte-er-et-regnefag-ikke-et-snakkefag
+
+https://www.forskersonen.no/kronikk-matematikk-meninger/matematikk-har-heldigvis-blitt-et-snakkefag/2521786?
+
+https://www.forskersonen.no/debattinnlegg-matematikk-meninger/svar-til-matematikksenteret-hva-skaper-matematisk-forstaelse/2525358
+
+https://www.forskersonen.no/kronikk-laering-matematikk/skal-norsk-skule-tilbake-til-pugg-og-oving/2706188
+
+
+ https://link.springer.com/article/10.1007/s40841-026-00491-w
+
+https://www.utdanningsnytt.no/evidensinformert-undervisning-forskning-laererstyrt-undervisning/apent-brev-fra-laerere-gi-laererstudentene-kunnskapen-som-virker/453216
+
+https://www.utdanningsnytt.no/kjetil-willoch-matematikk-matematikksenteret/matematikksenteret-bor-stille-strengere-krav/504652?
+
+https://www.facebook.com/groups/800514628418329
+
+**kritikk mot btc**
+
+https://www.facebook.com/groups/800514628418329 med litt skumming så tenker jeg: resultat av mistolking av btc
+
+https://fordhaminstitute.org/national/commentary/latest-math-fad-another-excuse-teach-nothing
+
+**Sammenligning hvis man tolker de to som PS-I vs I-PS**
+
+https://journals.sagepub.com/doi/10.3102/00346543211019105
+
+**Bruke begge**
+
+https://www.sciencedirect.com/science/article/pii/S1747938X23000295?via%3Dihub
+
+https://link.springer.com/chapter/10.1007/978-3-032-06893-4_6
+
+Det er noe i meg som tenker at vi bør faktisk fremstille posisjonene i et eget skriv og få frem at ting er egentlig nokså likt (gjetter jeg). 
+
+En annen kritikk er at BTC ikke bygger på forskning, kanskje vi bør ramse det opp en plass også.
+
+Jeg tenker ikke at alle må lese det, men bare se debatten og vite at vi ser den, og hvordan vi stiller oss til den. 
