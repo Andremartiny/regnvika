@@ -27,3 +27,19 @@ På innholdssidene i Regnvika benytter vi ikoner for å skille spørsmåls- og i
 > > [!danger] FIXME
 > > Vi kan også legge inn tagger som kan søkes, typ `#btc` eller `#regneferdigheter` osv osv. Er det noe vi skal gjøre/teste?
 
+### Søkefunksjonen
+
+Nettsiden har en utrolig rask søkefunksjon som du får tilgang til ved å trykke `ctrl+k`. Deretter skriver du inn det du ønsker å finne, for eksempel:
+
+- [[Regnvika/tenkende-klasserom/index|Hva er et tenkende klasserom]] – *en kort introduksjon til hensikten og hvordan den kobles til lærerrollen*
+- [[Regnvika/undervisningsressurser/oppgaver/index|Finn undervisningsressurser]] – *finn relevante oppgaver*
+%%
+Løsningsoversikten er foreløpig et utkast. Aktiver lenken hvis den publiseres:
+- [[Regnvika/undervisningsressurser/oppgaver/losninger/index|Løsningsforslag]] – egne sider med framgangsmåter og drøftinger.
+%%
+
+### Vil du hoppe rett i en undervisningstime?
+
+Hvis du rett og slett bare har lyst til å teste ut og gå for `learning by doing`-stilen kan du gå hit [[Regnvika/undervisningsressurser/kom-i-gang/første-time|første time]]. Der finne et knippe konkrete forslag. Forslagene inkluderer hvordan du introduserer en time, hvordan du holder flyten i en time, samt hvordan du oppsummerer.
+
+Merk at det her forventes at du har tilgang til [[Regnvika/tenkende-klasserom/03-vertikale-tavler|vertikale tavler]].
