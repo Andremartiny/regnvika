@@ -3,6 +3,7 @@ title: TODOLIST
 order: 100
 draft: true
 ---
+- [ ] Få inn kompetansedefinisjon fra overordnet del https://www.udir.no/lk20/overordnet-del/prinsipper-for-laring-utvikling-og-danning/kompetanse-i-fagene/?lang=nob
 - [ ] [[Regnvika/Læreplanen i matematikk/index|index]] FIXME'en
     - [ ] [[Regnvika/Læreplanen i matematikk/01 - Om faget/00-Skolefaget Matematikk|00-Skolefaget Matematikk]] FIXME'en + skrive om mhp index fila til læreplanen?
 - [ ] [[Regnvika/Læreplanen i matematikk/01 - Om faget/03-Kjerneelementene|03-Kjerneelementene]] FIXME'en
