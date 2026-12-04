@@ -23,7 +23,7 @@ Du som lærer kan se hvilke framstillinger elevene velger, hvor resonnementet st
 > - Ha én tush og noe å viske med per gruppe
 >
 
-> [!tip]- Hva sier forskningen?
+> [!tip]- Hva vet vi?
 > 
 > At de er viskbare reduserer terskelen for å notere ned egne tanker, selv om de er feil.
 > Det er mange grunner til at de skal være vertikale. Det gir bedre oversikt for både elev og lærer. 
