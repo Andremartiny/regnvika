@@ -4,12 +4,23 @@ order: 100/600
 tags:
 status: arbeidsnotat
 ---
+Du går forbi en gruppe elever som arbeider med en matematikkoppgave. Idet du nærmer deg, spør en av elevene:
+
+> «Er dette riktig?»
+
+Hva svarer du?
+
+Kanskje har eleven funnet en løsning, men ønsker bekreftelse på at den stemmer. Kanskje er eleven usikker på framgangsmåten. Eller kanskje spør eleven fordi du tilfeldigvis går forbi.
+
+Det samme spørsmålet kan altså være uttrykk for ulike behov.
+
+Liljedahl skiller mellom tre typer spørsmål som elever stiller læreren. Hensikten med dette skillet er å hjelpe oss med å vurdere når et svar kan føre eleven videre, og når det kan overta noe av tenkningen eleven selv kunne gjort.
+
+> **Hvordan kan vi hjelpe eleven videre uten å overta det matematiske arbeidet?**
 
 ## Hvilken hjelp trenger eleven?
 
-Et spørsmål kan være et ønske om bekreftelse, et tegn på at oppgaven er uklar eller et forsøk på å komme videre. Før du velger svar, trenger du å undersøke hva eleven faktisk trenger.
-
-Liljedahl skiller mellom tre typer spørsmål:
+De tre kategoriene av spørsmål er
 
 - **Tett-på-spørsmål:** Eleven spør fordi du tilfeldigvis er i nærheten. 
 - **Slutt-å-tenke-spørsmål:** Eleven ber deg overta en avgjørelse hen kan undersøke selv, for eksempel om et svar er riktig.
