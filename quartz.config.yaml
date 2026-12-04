@@ -114,24 +114,24 @@ plugins:
         repelForce: 0.5
         centerForce: 0.3
         linkDistance: 30
-        fontSize: 1.5
+        fontSize: 0.9
         opacityScale: 1
         removeTags: []
-        showTags: true
+        showTags: false
         focusOnHover: false
         enableRadial: false
       globalGraph:
         drag: true
         zoom: true
         depth: -1
-        scale: 1.5
+        scale: 0.9
         repelForce: 0.5
         centerForce: 0.5
         linkDistance: 30
-        fontSize: 1.5
+        fontSize: 0.9
         opacityScale: 1
         removeTags: []
-        showTags: true
+        showTags: false
         focusOnHover: true
         enableRadial: false
     layout:
