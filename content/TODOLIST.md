@@ -43,8 +43,6 @@ draft: true
 - [ ] **Utvikle oppgavebanken med et felles minimum av informasjon:** aktuell elevgruppe, hva elevene trenger å kunne, oppgavestart, mulige hint/utvidelser og spørsmål til oppsummering. Se om noen oppgaver trenger lærerkommentarer eller løsningsforslag som kan åpnes ved behov.
 - [ ] **La noen utenfor prosjektet lese forsiden og ett notat.** Spør: «Hva er Regnvika?», «Hvem er dette for?», «Hva fikk deg til å tenke?» og «Hva ville du klikket på videre?». Bruk svarene før dere legger til flere sider.
 
-
-
 KILDER TIL DEBATTEN
 
 https://www.aftenbladet.no/meninger/debatt/i/wgmv95/matematikk-har-blitt-et-snakkefag-prisen-vi-alle-betaler-for-det-er-hoey
@@ -58,7 +56,6 @@ https://www.forskersonen.no/kronikk-matematikk-meninger/matematikk-har-heldigvis
 https://www.forskersonen.no/debattinnlegg-matematikk-meninger/svar-til-matematikksenteret-hva-skaper-matematisk-forstaelse/2525358
 
 https://www.forskersonen.no/kronikk-laering-matematikk/skal-norsk-skule-tilbake-til-pugg-og-oving/2706188
-
 
  https://link.springer.com/article/10.1007/s40841-026-00491-w
 

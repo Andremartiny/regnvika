@@ -38,8 +38,3 @@ Løsningsoversikten er foreløpig et utkast. Aktiver lenken hvis den publiseres:
 - [[Regnvika/undervisningsressurser/oppgaver/losninger/index|Løsningsforslag]] – egne sider med framgangsmåter og drøftinger.
 %%
 
-### Vil du hoppe rett i en undervisningstime?
-
-Hvis du rett og slett bare har lyst til å teste ut og gå for `learning by doing`-stilen kan du gå hit [[Regnvika/undervisningsressurser/kom-i-gang/første-time|første time]]. Der finne et knippe konkrete forslag. Forslagene inkluderer hvordan du introduserer en time, hvordan du holder flyten i en time, samt hvordan du oppsummerer.
-
-Merk at det her forventes at du har tilgang til [[Regnvika/tenkende-klasserom/03-vertikale-tavler|vertikale tavler]].
