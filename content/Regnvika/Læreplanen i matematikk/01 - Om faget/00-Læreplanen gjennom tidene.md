@@ -1,5 +1,5 @@
 ---
-title: Skolefaget Matematikk
+title: Læreplanen gjennom tidene
 order: 100/100
 tags:
 ---
