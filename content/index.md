@@ -15,9 +15,7 @@ Men hva betyr egentlig alt dette for undervisningen din?
 > [!question]- *Hva legger du merke til?*
 > Elevene uttrykker idéene sine på ulike måter, og kan undersøke hverandres arbeid. Læreren har god oversikt til å følge opp tenkingen til elevene.
 
-Læreplanen gir oss både føringer og et handlingsrom. Innenfor dette handlingsrommet må vi som lærere tolke læreplanen, ta didaktiske valg og utvikle undervisningen vår.
-
-Det er derfor vi utvikler Regnvika.
+Læreplanen gir oss både føringer og et handlingsrom. Innenfor dette handlingsrommet må vi som lærere tolke læreplanen, ta didaktiske valg og utvikle undervisningen vår. Målet er å utvikle Regnvika til å bli en ressurs for nettopp dette arbeidet.
 
 Gjennom forklaringer, eksempler og konkrete undervisningspraksiser ønsker vi å gjøre læreplanen i matematikk mer tilgjengelig. Regnvika er en ressurs for alle som ønsker å forstå læreplanen og utvikle undervisningen sin i tråd med den.
 

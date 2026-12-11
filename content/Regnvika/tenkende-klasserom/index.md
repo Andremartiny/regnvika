@@ -25,11 +25,11 @@ Dette er spørsmål vi som lærere må ta stilling til, enten vi er bevisste på
 
 Tenk deg at du bestemmer deg for å endre hvor elevene arbeider med matematiske problemer.
 
-I stedet for å arbeide i hver sin skrivebok skal elevene arbeide sammen på vertikale, viskbare tavler.
+I stedet for å arbeide i hver sin skrivebok bestemmer du at elevene skal arbeide sammen på vertikale, viskbare tavler.
 
-Du har nå gjort en konkret endring i undervisningen din.
+Ved å innføre dette alene har du nå gjort én konkret endring i undervisningen din.
 
-Det gir deg også noe konkret å undersøke.
+Det gir deg også noe konkret å undersøke - mange endringer på én gang gjør det utfordrende å vurdere effekt av de enkelte endringene.
 
 Blir flere elever involvert i arbeidet? Hvordan uttrykker elevene ideene sine? Undersøker de hverandres framgangsmåter? Hvordan påvirker endringen dine muligheter til å følge opp elevenes tenkning?
 

@@ -2,6 +2,7 @@
 title: Grunnleggende ferdigheter
 order: 100/120
 tags:
+  - btc
 ---
 
 En klasse skal sammenligne to mobilabonnementer. Det ene har en lav månedspris, men høy pris per gigabyte. Det andre koster mer i måneden, men mindre per gigabyte.
