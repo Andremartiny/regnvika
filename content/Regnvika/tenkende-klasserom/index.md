@@ -3,54 +3,38 @@ title: Tenkende klasserom
 order: "100"
 tags:
 ---
-Tenk deg at du ønsker å legge bedre til rette for elevenes matematiske tenkning i undervisningen din.
+Du har nettopp hatt en time. Elevene jobbet i læringsgruppene sine, og du opplevde at de fleste jobbet godt og kom seg gjennom mye stoff. I neste time ønsker du at elevene i større grad skal diskutere sammen, og ikke alltid henvende seg til deg når de står fast. 
 
-Du har bestemt deg for at elevene skal få flere muligheter til å utforske, resonnere og diskutere matematiske sammenhenger.
+![[../../vedlegg/sittende.svg|400]]
 
-Du møter elevene neste morgen.
+> **Hvilken endring skal du gjøre?**
 
-> **Hva gjør du annerledes enn du gjorde i går?**
-
-## Fra intensjon til handling
-
-Det er ikke nødvendigvis vanskelig å være enig i at elevene bør få muligheter til å tenke, utforske og resonnere matematisk.
-
-Det som kan være vanskelig, er å omsette disse intensjonene til konkrete valg i undervisningen.
-
-Hva slags oppgaver skal vi bruke? Hvordan skal vi presentere dem? Hvordan skal elevene arbeide med dem? Hva gjør vi når elevene står fast? Og hvordan skal vi følge opp arbeidet deres?
+Nå dukker det opp mange spørsmål du må ta stilling til for å oppnå målet ditt. Er det noe med oppgavene du gir elevene? Måten du setter sammen gruppene på? Hvordan elevene arbeider med oppgavene? Eller kanskje hvordan du selv svarer når elevene ber om hjelp?
 
 Dette er spørsmål vi som lærere må ta stilling til, enten vi er bevisste på det eller ikke.
 
-## Noe vi kan undersøke
+> [!question] Spørsmål 
+> Hvordan ville du gått fram for å få elevene til å diskutere mer med hverandre?
 
-Tenk deg at du bestemmer deg for å endre hvor elevene arbeider med matematiske problemer.
 
-I stedet for å arbeide i hver sin skrivebok bestemmer du at elevene skal arbeide sammen på vertikale, viskbare tavler.
+Tenk deg at du velger å endre hvor elevene arbeider. I stedet for at elevene i gruppa arbeider i hver sin skrivebok, lar du dem arbeide sammen på en vertikal, viskbar tavle. Nå har elevene en felles arbeidsflate hvor de kan uttrykke, undersøke og videreutvikle hverandres ideer.
 
-Ved å innføre dette alene har du nå gjort én konkret endring i undervisningen din.
-
-Det gir deg også noe konkret å undersøke - mange endringer på én gang gjør det utfordrende å vurdere effekt av de enkelte endringene.
-
-Blir flere elever involvert i arbeidet? Hvordan uttrykker elevene ideene sine? Undersøker de hverandres framgangsmåter? Hvordan påvirker endringen dine muligheter til å følge opp elevenes tenkning?
-
-Og ikke minst: Hva lærer elevene?
+Du har gjort en konkret endring i undervisningen, og denne endringen gir deg noe konkret å undersøke.
+Henvender elevene seg oftere til hverandre? Hva diskuterer de? Hvordan bruker de hverandres matematiske ideer? Og hvordan påvirker endringen dine muligheter til å følge opp elevenes tenkning?
 
 Det er ikke gitt at endringen fører til det du ønsker å oppnå. Men du har fått et utgangspunkt for å undersøke og reflektere over egen undervisning.
-
 ## Tenkende klasserom som utgangspunkt
 
 Peter Liljedahls rammeverk _Building Thinking Classrooms_ består av 14 konkrete undervisningspraksiser som har til hensikt å legge bedre til rette for elevenes tenkning.
 
-Praksisene tar for seg mange av de valgene vi allerede gjør som matematikklærere, blant annet hvilke oppgaver vi gir, hvordan vi setter sammen grupper, hvordan vi svarer på spørsmål, og hvordan vi oppsummerer undervisningen.
+Praksisene tar for seg mange av de valgene vi allerede gjør som matematikklærere, blant annet hvilke oppgaver vi gir, hvordan vi setter sammen grupper, hvordan vi svarer på spørsmål, og hvordan vi oppsummerer undervisningen. Fordi praksisene er så konkrete, kan de også oppfattes som en oppskrift på hvordan matematikkundervisning skal gjennomføres. Men det konkrete ved praksisene gjør dem også egnet som utgangspunkt for utprøving og refleksjon.
 
 På Regnvika tar vi utgangspunkt i disse praksisene fordi vi ser forbindelser mellom dem og intensjonene i læreplanen, samtidig som de er konkrete nok til at vi kan prøve dem ut i egen undervisning.
 
-Det betyr ikke at vi skal slutte å gjøre det vi allerede gjør som fungerer godt. Det betyr heller ikke at alle praksisene vil fungere like godt for alle elever, i alle klasserom eller i alle matematiske sammenhenger.
-
 ## Å utvikle egen praksis
 
-Hensikten med å ta utgangspunkt i konkrete undervisningspraksiser er ikke nødvendigvis at vi skal ende opp med den samme undervisningen.
+Hensikten med å ta utgangspunkt i de samme undervisningspraksisene er ikke nødvendigvis at vi skal ende opp med den samme undervisningen.
 
 Når vi prøver ut en praksis, kan vi oppdage muligheter vi ikke tidligere har sett. Vi kan også oppdage utfordringer som gjør at vi må justere praksisen, kombinere den med andre praksiser eller velge å gjøre noe annet.
 
-Målet er ikke å utvikle undervisningen vår i tråd med Liljedahls rammeverk, men å utvikle undervisningen vår i tråd med læreplanen. Likevel har vi laget korte notater som tar for seg praksisene til et tenkende klasserom.
+Målet er ikke å utvikle undervisningen vår i tråd med Liljedahls rammeverk, men å utvikle undervisningen vår i tråd med læreplanen. Vi har laget korte notater som tar for seg praksisene til et tenkende klasserom for å ha konkrete didaktiske praksiser vi kan peke til og utforske.
